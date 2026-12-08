@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rodrigo Salgados · Cento de salgado com hora marcada</title>
+  <meta name="description" content="Cento de salgado por R$ 45 e meio cento por R$ 25. Escolha a quantidade, o dia e o horário (06h às 19h), receba em casa ou retire no local e confirme pelo WhatsApp." />
+  <meta name="theme-color" content="#1b1109" />
+  <link rel="canonical" href="https://wesleymsqt.github.io/landing-rodrigo-salgados/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Rodrigo Salgados" />
+  <meta property="og:url" content="https://wesleymsqt.github.io/landing-rodrigo-salgados/" />
+  <meta property="og:title" content="Rodrigo Salgados · Salgado quentinho, na hora que você marcar" />
+  <meta property="og:description" content="Cento R$ 45, meio cento R$ 25 e salgados de forno R$ 65 o cento. Entrega ou retirada, das 06h às 19h." />
+  <meta property="og:image" content="https://wesleymsqt.github.io/landing-rodrigo-salgados/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Salgados dourados caindo numa caixa de papelão, com a marca Rodrigo Salgados e o preço do cento." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rodrigo Salgados · Salgado quentinho, na hora que você marcar" />
+  <meta name="twitter:description" content="Cento R$ 45, meio cento R$ 25 e salgados de forno R$ 65 o cento. Entrega ou retirada, das 06h às 19h." />
+  <meta name="twitter:image" content="https://wesleymsqt.github.io/landing-rodrigo-salgados/assets/og-image.jpg" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.8 6 6.6.7-4.9 4.5 1.4 6.5L12 16.9l-5.9 3.3 1.4-6.5-4.9-4.5 6.6-.7Z" fill="currentColor" /></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></g></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 8h14l-1 12H6Z" /><path d="M9 8V6.5a3 3 0 0 1 6 0V8" /></g></symbol>
+    <symbol id="i-moto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16.5" r="3" /><circle cx="18" cy="16.5" r="3" /><path d="M6 16.5h6l3-6h-4M15 10.5l3 6M14 6h3l1.5 4.5" /></g></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5" /><path d="M3 10h18M7 15h4" stroke-linecap="round" /></g></symbol>
+    <symbol id="i-hash" viewBox="0 0 24 24"><path d="M9 4 7 20M17 4l-2 16M4.5 9h16M3.5 15h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" /></g></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z" /></symbol>
+
+    <!-- Ilustrações dos cards de preço -->
+    <symbol id="s-coxinha" viewBox="0 0 120 120">
+      <path d="M60 14c6 10 30 34 34 56 4 22-12 38-34 38S22 92 26 70c4-22 28-46 34-56Z" fill="#e39a3b" stroke="#2b1a0e" stroke-width="4" stroke-linejoin="round" />
+      <path d="M60 14c3 6 13 18 20 30" fill="none" stroke="#ffd27a" stroke-width="5" stroke-linecap="round" opacity=".7" />
+      <g fill="#a85a14"><circle cx="48" cy="66" r="2.4" /><circle cx="70" cy="58" r="2" /><circle cx="62" cy="82" r="2.6" /><circle cx="44" cy="88" r="2" /><circle cx="78" cy="80" r="2.2" /><circle cx="56" cy="46" r="1.8" /><circle cx="68" cy="96" r="2" /></g>
+    </symbol>
+    <symbol id="s-bolinha" viewBox="0 0 120 120">
+      <circle cx="40" cy="74" r="24" fill="#e8a443" stroke="#2b1a0e" stroke-width="4" />
+      <circle cx="78" cy="78" r="22" fill="#df9334" stroke="#2b1a0e" stroke-width="4" />
+      <circle cx="60" cy="44" r="24" fill="#eeb04f" stroke="#2b1a0e" stroke-width="4" />
+      <g fill="#a85a14"><circle cx="34" cy="70" r="2" /><circle cx="46" cy="82" r="2.2" /><circle cx="80" cy="72" r="2" /><circle cx="72" cy="86" r="1.8" /><circle cx="54" cy="40" r="2" /><circle cx="66" cy="50" r="2.2" /></g>
+      <path d="M49 33c4-5 11-6 15-4" fill="none" stroke="#fff1c9" stroke-width="4" stroke-linecap="round" opacity=".75" />
+    </symbol>
+    <symbol id="s-forno" viewBox="0 0 120 120">
+      <rect x="14" y="44" width="92" height="38" rx="19" fill="#d9883a" stroke="#2b1a0e" stroke-width="4" />
+      <path d="M36 46c-6 10-6 24 0 34M56 46c-6 10-6 24 0 34M76 46c-6 10-6 24 0 34" fill="none" stroke="#8a4510" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M26 54c6-4 16-6 24-5" fill="none" stroke="#ffd896" stroke-width="4" stroke-linecap="round" opacity=".8" />
+      <g fill="#fff4e2"><circle cx="46" cy="40" r="2" /><circle cx="66" cy="37" r="1.6" /><circle cx="84" cy="41" r="2" /></g>
+    </symbol>
+    <symbol id="s-kibe" viewBox="0 0 120 120">
+      <path d="M12 62c14-22 36-30 48-30s34 8 48 30c-14 22-36 30-48 30S26 84 12 62Z" fill="#b8692a" stroke="#2b1a0e" stroke-width="4" stroke-linejoin="round" />
+      <path d="M30 56c10-10 22-14 30-14" fill="none" stroke="#e7a462" stroke-width="4" stroke-linecap="round" opacity=".8" />
+      <g fill="#6e3510"><circle cx="46" cy="66" r="2" /><circle cx="62" cy="74" r="2.2" /><circle cx="76" cy="62" r="2" /><circle cx="58" cy="56" r="1.6" /><circle cx="86" cy="70" r="1.8" /></g>
+    </symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="topo">
+    <a class="brand" href="#topo" aria-label="Rodrigo Salgados, início">
+      <img class="brand__logo" src="assets/logo.svg" width="48" height="48" alt="" />
+      <span class="brand__name"><small>Rodrigo</small>Salgados</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#precos">Preços</a>
+      <a href="#como-pedir">Como pedir</a>
+      <a href="#por-que">Por que a gente</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn--small" data-order href="https://rodrigo-salgados.netlify.app/" target="_blank" rel="noopener">Fazer pedido</a>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ HERO (sticky: os salgados enchem a caixa no scroll) ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__sticky">
+        <div class="hero__rays" aria-hidden="true"></div>
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="hero__fallback" aria-hidden="true"><img src="assets/logo.svg" alt="" width="320" height="320" /></div>
+        <div class="hero__shade" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <p class="kicker"><span class="kicker__dot" aria-hidden="true"></span>Cento de salgado <span class="sep" aria-hidden="true">·</span> encomendas</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="ln"><span class="ln__in">Salgado</span></span>
+            <span class="ln"><span class="ln__in hl">quentinho,</span></span>
+            <span class="ln ln--sm"><span class="ln__in">na hora que você marcar.</span></span>
+          </h1>
+          <p class="hero__lead">Escolha a quantidade, o dia e o horário. A gente prepara, você recebe em casa ou retira no local, e tudo se confirma pelo WhatsApp.</p>
+          <ul class="hero__prices" aria-label="Preços principais">
+            <li><span>Cento</span><strong>R$&nbsp;45</strong></li>
+            <li><span>Meio cento</span><strong>R$&nbsp;25</strong></li>
+          </ul>
+          <div class="hero__cta">
+            <a class="btn btn--big" data-order href="https://rodrigo-salgados.netlify.app/" target="_blank" rel="noopener">Fazer meu pedido <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+            <a class="btn btn--ghost" href="#precos">Ver todos os preços</a>
+          </div>
+        </div>
+
+        <div class="hero__end">
+          <p class="eyebrow eyebrow--light">Caixa cheia</p>
+          <p class="hero__end-title">Isso é <span class="hl">um cento.</span></p>
+          <p class="hero__end-lead">100 salgados fritos por <strong>R$&nbsp;45</strong>. Marque o dia e a hora, e a caixa sai quentinha.</p>
+          <a class="btn btn--big" data-order href="https://rodrigo-salgados.netlify.app/" target="_blank" rel="noopener">Encomendar o meu <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+        </div>
+
+        <div class="counter" aria-hidden="true">
+          <span class="counter__num"><span data-count>0</span></span>
+          <span class="counter__label" data-count-label>salgados na caixa</span>
+        </div>
+        <p class="scroll-hint" aria-hidden="true"><span></span>Role para encher a caixa</p>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Cento de salgado</span><i>✦</i><span>Meio cento</span><i>✦</i><span>Salgados de forno</span><i>✦</i><span>Entrega ou retirada</span><i>✦</i><span>Aceitamos cartão</span><i>✦</i><span>Das 06h às 19h</span><i>✦</i>
+        <span>Cento de salgado</span><i>✦</i><span>Meio cento</span><i>✦</i><span>Salgados de forno</span><i>✦</i><span>Entrega ou retirada</span><i>✦</i><span>Aceitamos cartão</span><i>✦</i><span>Das 06h às 19h</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ PREÇOS ============ -->
+    <section class="section section--cream" id="precos" aria-labelledby="precos-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Cardápio de preços</p>
+          <h2 class="h2" id="precos-title" data-reveal>Preço de cento, <span class="hl-dark">sem conta difícil.</span></h2>
+          <p class="section__lead" data-reveal>Os mesmos valores do site de pedidos. Lá você digita a quantidade de cada tipo e o total aparece na hora.</p>
+        </header>
+
+        <div class="menu">
+          <article class="dish dish--feature" data-reveal>
+            <div class="dish__art"><svg aria-hidden="true"><use href="#s-coxinha" /></svg></div>
+            <div class="dish__body">
+              <p class="dish__tag">Salgados normais</p>
+              <h3 class="dish__name">Um cento</h3>
+              <p class="dish__desc">100 salgados fritos. Acima de 100, continua R$&nbsp;45 o cento.</p>
+            </div>
+            <p class="dish__price"><small>R$</small>45<sup>,00</sup></p>
+          </article>
+
+          <article class="dish" data-reveal>
+            <div class="dish__art"><svg aria-hidden="true"><use href="#s-bolinha" /></svg></div>
+            <div class="dish__body">
+              <p class="dish__tag">Salgados normais</p>
+              <h3 class="dish__name">Meio cento</h3>
+              <p class="dish__desc">De 50 a 99 salgados: R$&nbsp;25 a cada 50.</p>
+            </div>
+            <p class="dish__price"><small>R$</small>25<sup>,00</sup></p>
+          </article>
+
+          <article class="dish" data-reveal>
+            <div class="dish__art"><svg aria-hidden="true"><use href="#s-forno" /></svg></div>
+            <div class="dish__body">
+              <p class="dish__tag">Salgados de forno</p>
+              <h3 class="dish__name">Cento de forno</h3>
+              <p class="dish__desc">Ou R$&nbsp;32,50 a cada 50 salgados de forno.</p>
+            </div>
+            <p class="dish__price"><small>R$</small>65<sup>,00</sup></p>
+          </article>
+
+          <article class="dish" data-reveal>
+            <div class="dish__art"><svg aria-hidden="true"><use href="#s-kibe" /></svg></div>
+            <div class="dish__body">
+              <p class="dish__tag">Poucas unidades</p>
+              <h3 class="dish__name">Avulso</h3>
+              <p class="dish__desc">Abaixo de 50 salgados normais, cada um sai por R$&nbsp;0,60.</p>
+            </div>
+            <p class="dish__price"><small>R$</small>0<sup>,60</sup></p>
+          </article>
+        </div>
+
+        <div class="menu__note" data-reveal>
+          <p><strong>Quer alterar ou personalizar o pedido?</strong> Soma <strong class="nowrap">R$&nbsp;8,00</strong>, uma vez só no pedido. A entrega e a forma de pagamento são combinadas na confirmação.</p>
+          <a class="btn" data-order href="https://rodrigo-salgados.netlify.app/" target="_blank" rel="noopener">Montar meu pedido <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO PEDIR ============ -->
+    <section class="section section--dark" id="como-pedir" aria-labelledby="como-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--light">Como pedir</p>
+          <h2 class="h2" id="como-title" data-reveal>Do pedido à caixa, <span class="hl">em quatro passos.</span></h2>
+        </header>
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__n" aria-hidden="true">01</span>
+            <h3>Diga quantos</h3>
+            <p>Digite a quantidade de salgados normais e de forno. Dá para pedir a partir de 1.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__n" aria-hidden="true">02</span>
+            <h3>Marque dia e hora</h3>
+            <p>Escolha a data e uma janela de 1 hora, das 06h às 19h. Os horários livres aparecem na tela.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__n" aria-hidden="true">03</span>
+            <h3>Entrega ou retirada</h3>
+            <p>Preencha nome e telefone, e informe o endereço ou escolha retirar no local.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__n" aria-hidden="true">04</span>
+            <h3>Confirme no WhatsApp</h3>
+            <p>O pedido vai pronto para o WhatsApp. O horário fica reservado por 2 horas enquanto você confirma.</p>
+          </li>
+        </ol>
+        <div class="steps__cta" data-reveal>
+          <a class="btn btn--big" data-order href="https://rodrigo-salgados.netlify.app/" target="_blank" rel="noopener">Começar pelo passo 1 <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POR QUE ============ -->
+    <section class="section section--cream" id="por-que" aria-labelledby="porque-title">
+      <div class="container why">
+        <figure class="why__photo" data-photo="assets/fotos/salgados.jpg" data-alt="Caixa com salgados fritos da Rodrigo Salgados" data-reveal>
+          <div class="why__art" aria-hidden="true">
+            <img src="assets/logo.svg" alt="" width="220" height="220" />
+          </div>
+          <figcaption class="why__badge"><span>06h</span><small>às</small><span>19h</span></figcaption>
+        </figure>
+
+        <div class="why__panel" data-reveal>
+          <p class="eyebrow eyebrow--light">Por que a gente</p>
+          <h2 class="h2 h2--xl" id="porque-title">O melhor salgado da região.</h2>
+          <p class="why__sub">É o que diz o nosso Instagram. E o pedido foi pensado para ser tão fácil quanto comer um.</p>
+          <ul class="perks">
+            <li><svg aria-hidden="true"><use href="#i-clock" /></svg><div><strong>Hora marcada</strong><span>Janelas de 1 hora, das 06h às 19h.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-moto" /></svg><div><strong>Entrega ou retirada</strong><span>Você escolhe como prefere receber.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-card" /></svg><div><strong>Aceitamos cartão</strong><span>Pagamento combinado na confirmação.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-hash" /></svg><div><strong>Quantidade livre</strong><span>Do lanche da tarde à festa inteira.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROVAS SOCIAIS ============ -->
+    <section class="section section--paper" id="quem-provou" aria-labelledby="provou-title">
+      <div class="container">
+        <header class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">Quem provou</p>
+            <h2 class="h2" id="provou-title" data-reveal>Festa boa termina <span class="hl-dark">com a caixa vazia.</span></h2>
+          </div>
+          <a class="ig-card" data-ig href="https://www.instagram.com/rodrigosalgados_/" target="_blank" rel="noopener" data-reveal>
+            <svg aria-hidden="true"><use href="#i-ig" /></svg>
+            <span><small>Siga no Instagram</small>@rodrigosalgados_</span>
+          </a>
+        </header>
+
+        <p class="demo-note">Depoimentos ilustrativos. Substitua por avaliações reais de clientes antes de publicar.</p>
+        <div class="quotes" data-quotes>
+          <blockquote class="quote" data-reveal>
+            <div class="quote__stars" aria-label="5 de 5 estrelas"><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg></div>
+            <p>“Pedi o cento para o aniversário da minha filha e chegou quentinho, no horário que eu marquei.”</p>
+            <footer>Cliente <span>· aniversário</span></footer>
+          </blockquote>
+          <blockquote class="quote quote--dark" data-reveal>
+            <div class="quote__stars" aria-label="5 de 5 estrelas"><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg></div>
+            <p>“Fiz o pedido pelo celular em dois minutos e retirei no caminho do trabalho.”</p>
+            <footer>Cliente <span>· café da firma</span></footer>
+          </blockquote>
+          <blockquote class="quote" data-reveal>
+            <div class="quote__stars" aria-label="5 de 5 estrelas"><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg><svg aria-hidden="true"><use href="#i-star" /></svg></div>
+            <p>“Sequinho e bem recheado. Não sobrou nenhum, já marquei o próximo.”</p>
+            <footer>Cliente <span>· reunião de família</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--cream" id="duvidas" aria-labelledby="faq-title">
+      <div class="container faq">
+        <header class="faq__head">
+          <p class="eyebrow">Dúvidas</p>
+          <h2 class="h2" id="faq-title" data-reveal>Antes de pedir</h2>
+          <p class="section__lead">Não achou o que procurava? Chame no WhatsApp <a class="link" data-wa-text href="https://wa.me/5588992342640">(88) 99234-2640</a>.</p>
+        </header>
+        <div class="faq__list">
+          <details class="qa" data-reveal>
+            <summary>Qual é a quantidade mínima?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <p>Não tem mínimo: dá para pedir a partir de 1 salgado. Abaixo de 50 salgados normais, cada um sai por R$&nbsp;0,60. De 50 a 99, são R$&nbsp;25 a cada 50. A partir de 100, R$&nbsp;45 o cento.</p>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>Vocês entregam?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <p>Sim. No pedido você escolhe entre entrega ou retirada no local. O valor da entrega é confirmado pelo WhatsApp, junto com o pedido.</p>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>Quais horários posso escolher?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <p>Das 06h às 19h, em janelas de 1 hora. O horário 06:00, por exemplo, vale de 05:00 às 06:00. Ao escolher a data, o site mostra quais horários ainda estão livres.</p>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>Aceitam cartão?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <p>Sim, aceitamos cartão. A forma de pagamento é combinada na confirmação do pedido pelo WhatsApp.</p>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>Posso alterar ou personalizar o pedido?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <p>Pode. Qualquer alteração ou personalização soma R$&nbsp;8,00, uma vez só no pedido. Observações simples, como “ligar ao chegar”, não têm custo.</p>
+          </details>
+          <details class="qa" data-reveal>
+            <summary>O horário fica garantido?<svg aria-hidden="true"><use href="#i-plus" /></svg></summary>
+            <p>Ao revisar o pedido, o horário fica reservado por 2 horas. É só enviar a mensagem pelo WhatsApp nesse tempo para confirmar.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="final" id="pedido" aria-labelledby="final-title">
+      <div class="final__rays" aria-hidden="true"></div>
+      <div class="container final__inner">
+        <img class="final__logo" src="assets/logo.svg" alt="" width="132" height="132" loading="lazy" />
+        <h2 class="final__title" id="final-title" data-reveal><span>Seu cento,</span> <span>na hora certa.</span></h2>
+        <p class="final__lead" data-reveal>Escolha a quantidade, marque o horário e confirme pelo WhatsApp.</p>
+        <div class="final__cta" data-reveal>
+          <a class="btn btn--big btn--dark" data-order href="https://rodrigo-salgados.netlify.app/" target="_blank" rel="noopener">Fazer meu pedido <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          <a class="btn btn--big btn--outline" data-wa href="https://wa.me/5588992342640" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa" /></svg> Falar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#topo" aria-label="Rodrigo Salgados, voltar ao topo">
+          <img class="brand__logo" src="assets/logo.svg" width="48" height="48" alt="" loading="lazy" />
+          <span class="brand__name"><small>Rodrigo</small>Salgados</span>
+        </a>
+        <p class="footer__tag">Cento de salgado com hora marcada.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Rodapé">
+        <a href="#precos">Preços</a>
+        <a href="#como-pedir">Como pedir</a>
+        <a href="#por-que">Por que a gente</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <div class="footer__contact" data-contacts>
+        <p><a data-order href="https://rodrigo-salgados.netlify.app/" target="_blank" rel="noopener">Site de pedidos</a></p>
+        <p><a data-wa href="https://wa.me/5588992342640" target="_blank" rel="noopener">WhatsApp <span data-cfg="whatsappLabel">(88) 99234-2640</span></a></p>
+        <p><a data-ig href="https://www.instagram.com/rodrigosalgados_/" target="_blank" rel="noopener">Instagram @rodrigosalgados_</a></p>
+        <p class="footer__muted">Pedidos das 06h às 19h</p>
+        <p class="footer__muted" data-cfg-line="address"></p>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>© <span id="year">2026</span> Rodrigo Salgados. Todos os direitos reservados.</p>
+      <a class="credit" href="https://wesleymsqt.github.io/my-portfolio/" target="_blank" rel="noopener">Designed &amp; developed by <svg class="credit__logo" viewBox="3 -52 160 55" role="img" aria-label="wm"><path fill="currentColor" d="M18.6 0.9 17.7 0.1Q16.7 -10.7 15.7 -20Q14.6 -29.3 13.5 -38Q13.3 -40.1 12.7 -40.8Q12 -41.5 11 -41.5Q10 -41.5 8.7 -40.7Q7.4 -39.8 6 -38.4L4.8 -39.6Q8.3 -44.6 11.7 -47.1Q15 -49.6 18.4 -49.6Q22.2 -49.6 24.1 -47.5Q25.9 -45.4 26.2 -40.8Q26.8 -34.4 27.4 -26.5Q27.9 -18.7 28.3 -11Q32.9 -19.4 37.5 -28.6Q42.1 -37.9 46.9 -47.6H53Q53.4 -44.7 53.9 -39.8Q54.4 -34.9 54.9 -29.2Q55.3 -23.5 55.8 -18.1Q56.3 -12.6 56.7 -8.6Q60.2 -13.1 63 -16.8Q65.7 -20.5 68.5 -25.1Q70.1 -27.7 70.6 -30.3Q71.1 -32.9 70.1 -35.4L68.4 -39.8Q66.9 -43.9 68.8 -46.9Q70.6 -49.9 73.9 -49.9Q77.1 -49.9 78.7 -47.9Q80.2 -45.8 80.2 -42.6Q80.2 -40.3 79.2 -37.7Q78.1 -35 75.4 -30.2Q71.6 -23.5 65.6 -15.6Q59.6 -7.7 52.1 0.2L46.2 0.9L45.3 0.1Q44.5 -7.7 43.8 -15.1Q43 -22.5 41.9 -31.4Q38.2 -23.6 33.8 -15.2Q29.3 -6.9 24.9 0.2ZM87.6 0 75.4 0.7 74.6 0 82.3 -36.8Q83.2 -40.8 79.5 -42.3L77.7 -43.2L77.9 -44.2L96.5 -49.7L97.4 -48.8L95.3 -38Q100.4 -43.3 105.7 -46.5Q111 -49.6 115.6 -49.6Q118.8 -49.6 120.9 -47.7Q123 -45.7 123 -41.6Q123 -40.7 122.9 -39.8Q122.8 -38.9 122.7 -37.9Q127.7 -43.3 132.8 -46.5Q138 -49.6 142.7 -49.6Q145.9 -49.6 147.9 -47.7Q150 -45.7 150 -41.6Q150 -39.5 149.6 -37.2Q149.2 -35 148.6 -32.6L143.4 -11.2Q143 -9.6 142.7 -8.5Q142.4 -7.4 142.4 -6.6Q142.4 -4.5 144.1 -4.5Q145.6 -4.5 147.5 -5.8Q149.3 -7 151.5 -9.2L152.5 -8.2Q151.1 -6 148.8 -3.8Q146.5 -1.5 143.4 0Q140.4 1.5 136.6 1.5Q133.3 1.5 131.5 -0.1Q129.7 -1.6 129.7 -4.4Q129.7 -6.5 130.2 -8.8Q130.7 -11 131.4 -13.4L135.5 -30.3Q136.1 -32.9 136.6 -35.1Q137 -37.3 137 -38.7Q137 -42.2 133.8 -42.2Q129.2 -42.2 122.2 -35.3Q122.1 -35.1 122 -34.9Q122 -34.6 122 -34.3L119.2 -21.3Q118.1 -16 117.1 -10.7Q116.1 -5.4 115 0L102.9 0.7L102.1 0L108.8 -31.7Q109.2 -33.7 109.5 -35.5Q109.8 -37.2 109.8 -38.5Q109.8 -41.8 106.8 -41.8Q101.7 -41.8 94.8 -35.3L91.7 -21.3Q90.6 -16 89.6 -10.7Q88.6 -5.4 87.6 0Z"/><circle cx="152" cy="-5.5" r="7" fill="#f28c1b"/></svg></a>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-wa href="https://wa.me/5588992342640" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg aria-hidden="true"><use href="#i-wa" /></svg>
+  </a>
+</body>
+</html>
