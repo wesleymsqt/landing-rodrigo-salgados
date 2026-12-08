@@ -74,7 +74,7 @@ h1, h2, h3 { margin: 0; font-weight: 800; }
 .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -10px rgba(242, 140, 27, .7); }
 .btn:hover svg { transform: translateX(3px); }
 .btn--small { padding: .65rem 1.1rem; font-size: .95rem; }
-.btn--big { padding: 1.1rem 1.75rem; font-size: 1.075rem; }
+.btn--big { min-height: 3.75rem; padding: 1.1rem 1.75rem; font-size: 1.075rem; }
 .btn--ghost { --bg: transparent; --fg: var(--on-dark); --bd: rgba(247, 236, 224, .35); }
 .btn--ghost:hover { --bd: var(--on-dark); box-shadow: none; }
 .btn--dark { --bg: var(--ink); --fg: var(--on-dark); --bd: var(--ink); }
@@ -144,8 +144,9 @@ h1, h2, h3 { margin: 0; font-weight: 800; }
   position: relative; z-index: 2;
   display: flex; flex-direction: column; justify-content: center;
   height: 100%;
-  width: min(40rem, 100%);
-  padding: 6rem var(--pad) 4rem calc(var(--pad) + max(0px, (100vw - 1200px - 2 * var(--pad)) / 2));
+  --edge: max(0px, (100vw - 1200px - 2 * var(--pad)) / 2);
+  width: min(100%, calc(40rem + var(--edge)));
+  padding: 6rem var(--pad) 4rem calc(var(--pad) + var(--edge));
 }
 .kicker {
   display: inline-flex; align-items: center; gap: .55rem; align-self: flex-start;
@@ -186,7 +187,7 @@ h1, h2, h3 { margin: 0; font-weight: 800; }
 .hero__prices strong {
   font: 800 1.6rem/1 var(--f-display); font-variation-settings: 'wdth' 80, 'opsz' 40; color: var(--yellow);
 }
-.hero__cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.8rem; }
+.hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; margin-top: 1.8rem; }
 
 .counter {
   position: absolute; z-index: 2; right: calc(var(--pad) + max(0px, (100vw - 1200px - 2 * var(--pad)) / 2)); bottom: 2.4rem;
